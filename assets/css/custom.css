@@ -21,6 +21,26 @@
 }
 
 /* Hero display wordmark tuned for 8-character name */
+.section-hero-v1 {
+  background: #010907;
+}
+
+.section-hero-v1 .bg-video {
+  background: #010907 url("../images/video/corridor-poster.jpg") center / cover no-repeat;
+  overflow: hidden;
+}
+
+.section-hero-v1 .bg-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.section-hero-v1 .bg-video .video-overlay {
+  opacity: 0.85;
+}
+
 .section-hero-v1 .davies-large {
   font-size: clamp(46px, 9.8vw, 152px);
   line-height: clamp(50px, 9.6vw, 142px);
