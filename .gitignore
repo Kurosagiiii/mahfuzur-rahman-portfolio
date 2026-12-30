@@ -1,0 +1,13 @@
+# Local tooling & project metadata
+.context-library/
+project handover/
+.DS_Store
+**/.DS_Store
+
+# Unused heavy template videos (kept locally, not used by index.html)
+assets/images/video/wave-bg.mp4
+assets/images/video/nexbot.mp4
+assets/images/video/davies-video.mp4
+
+# Duplicate draft CV (index.html links to Mahfuzur Rahman CV.pdf)
+Personal Documents/Mahfuzur Rahman - CV.pdf
